@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Falak Al Anwar</string>
+    <string name="widget_name">Jadwal Sholat &amp; Hijriyah Al Anwar</string>
+    <string name="widget_desc">Menampilkan tanggal Hijriyah, Masehi, Pasaran, sisa waktu sholat, dan 5 waktu sholat (WIB/WIS).</string>
+</resources>
